@@ -1,12 +1,3 @@
-# =====================================================
-# FORMULÁRIO INTELIGENTE DE PERSONAS
-# Trabalho em Python
-# =====================================================
-
-# ==========================================
-# PONTUAÇÃO DAS PERSONAS
-# ==========================================
-
 personas = {
     "Criador de Conteúdo": 0,
     "Estudante": 0,
@@ -14,9 +5,6 @@ personas = {
     "Cinematográfico / Storyteller": 0
 }
 
-# ==========================================
-# DESCRIÇÃO DAS PERSONAS
-# ==========================================
 
 descricao_personas = {
 
@@ -84,17 +72,11 @@ descricao_personas = {
     }
 }
 
-# =====================================================
-# INÍCIO DO FORMULÁRIO
-# =====================================================
 
 print("\n========================================")
 print("🧠 FORMULÁRIO INTELIGENTE DE PERSONAS")
 print("========================================")
 
-# =====================================================
-# PERGUNTA 1
-# =====================================================
 
 print("\n❓ PERGUNTA 1")
 print("O que você mais gosta de registrar?\n")
@@ -118,9 +100,6 @@ elif resposta1 == "3":
 elif resposta1 == "4":
     personas["Cinematográfico / Storyteller"] += 2
 
-# =====================================================
-# PERGUNTA 2
-# =====================================================
 
 print("\n❓ PERGUNTA 2")
 print("Como você prefere usar a câmera?\n")
@@ -144,9 +123,6 @@ elif resposta2 == "3":
 elif resposta2 == "4":
     personas["Cinematográfico / Storyteller"] += 1
 
-# =====================================================
-# PERGUNTA 3
-# =====================================================
 
 print("\n❓ PERGUNTA 3")
 print("Qual dessas opções mais combina com você?\n")
@@ -170,9 +146,6 @@ elif resposta3 == "3":
 elif resposta3 == "4":
     personas["Cinematográfico / Storyteller"] += 2
 
-# =====================================================
-# PERGUNTA 4
-# =====================================================
 
 print("\n❓ PERGUNTA 4")
 print("O que é mais importante pra você na câmera?\n")
@@ -196,9 +169,6 @@ elif resposta4 == "3":
 elif resposta4 == "4":
     personas["Cinematográfico / Storyteller"] += 3
 
-# =====================================================
-# RESULTADO FINAL
-# =====================================================
 
 persona_final = max(personas, key=personas.get)
 
@@ -210,34 +180,22 @@ print("========================================")
 
 print(f"\n✅ Persona identificada: {persona_final}")
 
-# ==========================================
-# PERFIL
-# ==========================================
 
 print("\n🧠 Perfil:")
 print(dados["perfil"])
 
-# ==========================================
-# O QUE MAIS GOSTA
-# ==========================================
 
 print("\n❤️ O que você mais gosta:")
 
 for item in dados["gosta"]:
     print(f"✔ {item}")
 
-# ==========================================
-# MODOS DE CÂMERA
-# ==========================================
 
 print("\n📱 Modos ideais da câmera:")
 
 for modo in dados["modos"]:
     print(f"✔ {modo}")
 
-# ==========================================
-# PONTUAÇÃO FINAL
-# ==========================================
 
 print("\n========================================")
 print("📊 PONTUAÇÃO FINAL")
